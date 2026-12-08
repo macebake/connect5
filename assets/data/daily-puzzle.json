@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-07",
-  "puzzleNumber": 237,
+  "date": "2026-12-08",
+  "puzzleNumber": 238,
   "startTiles": [
     {
-      "row": 7,
-      "col": 1,
-      "letter": "Z"
-    },
-    {
-      "row": 0,
-      "col": 6,
-      "letter": "W"
-    },
-    {
-      "row": 9,
+      "row": 4,
       "col": 7,
-      "letter": "T"
-    },
-    {
-      "row": 3,
-      "col": 3,
-      "letter": "U"
-    },
-    {
-      "row": 5,
-      "col": 8,
       "letter": "W"
+    },
+    {
+      "row": 2,
+      "col": 9,
+      "letter": "W"
+    },
+    {
+      "row": 8,
+      "col": 6,
+      "letter": "F"
+    },
+    {
+      "row": 4,
+      "col": 5,
+      "letter": "W"
+    },
+    {
+      "row": 6,
+      "col": 5,
+      "letter": "H"
     }
   ],
-  "generatedAt": "2026-12-07T07:46:50.900Z"
+  "generatedAt": "2026-12-08T10:45:07.416Z"
 }
