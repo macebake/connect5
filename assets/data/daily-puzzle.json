@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-24",
-  "puzzleNumber": 254,
+  "date": "2026-12-25",
+  "puzzleNumber": 255,
   "startTiles": [
     {
-      "row": 3,
-      "col": 3,
-      "letter": "X"
-    },
-    {
-      "row": 1,
-      "col": 7,
+      "row": 6,
+      "col": 0,
       "letter": "V"
     },
     {
-      "row": 5,
-      "col": 0,
-      "letter": "P"
+      "row": 7,
+      "col": 8,
+      "letter": "J"
     },
     {
-      "row": 1,
-      "col": 0,
-      "letter": "B"
+      "row": 4,
+      "col": 5,
+      "letter": "X"
     },
     {
-      "row": 5,
-      "col": 7,
+      "row": 4,
+      "col": 9,
       "letter": "D"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "letter": "X"
     }
   ],
-  "generatedAt": "2026-12-24T05:50:21.663Z"
+  "generatedAt": "2026-12-25T05:40:58.742Z"
 }
