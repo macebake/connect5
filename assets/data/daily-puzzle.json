@@ -1,32 +1,32 @@
 {
-  "date": "2027-01-01",
-  "puzzleNumber": 262,
+  "date": "2027-01-02",
+  "puzzleNumber": 263,
   "startTiles": [
-    {
-      "row": 0,
-      "col": 2,
-      "letter": "V"
-    },
-    {
-      "row": 5,
-      "col": 2,
-      "letter": "R"
-    },
     {
       "row": 6,
       "col": 5,
-      "letter": "V"
+      "letter": "U"
+    },
+    {
+      "row": 9,
+      "col": 1,
+      "letter": "S"
+    },
+    {
+      "row": 7,
+      "col": 2,
+      "letter": "E"
+    },
+    {
+      "row": 2,
+      "col": 8,
+      "letter": "R"
     },
     {
       "row": 5,
-      "col": 7,
-      "letter": "I"
-    },
-    {
-      "row": 0,
-      "col": 4,
-      "letter": "E"
+      "col": 9,
+      "letter": "V"
     }
   ],
-  "generatedAt": "2027-01-01T06:28:39.518Z"
+  "generatedAt": "2027-01-02T05:50:33.295Z"
 }
